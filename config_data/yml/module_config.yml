@@ -2,7 +2,7 @@ Name: 'NSCLC_master_yml'
 
 samples_tsv: 'path/to/samples.tsv'
 
-Ascession_geo_name: 'GSE11803'
+Ascession_geo_name: 'GSE111803'
 
 
 reference:
@@ -13,8 +13,8 @@ reference:
 
 #might not need fastqc
 fastqc_params:
-  - threads: 2
-  
+  threads: 2
+
 #might not need multiqc
 multiqc_params:
   - '--outdir'

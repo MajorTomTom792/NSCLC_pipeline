@@ -40,11 +40,11 @@ rule QC_analysis:
         zip  = expand("results/FastQC/{GEO_name}/{accession}_fastqc.zip", GEO_name=GEO_name, accession=ACCESSIONS)
     params:
         threads = config['fastqc_params']['threads'],
-        outdir = 'results/FastQC/{GEO_name}/'
+        outdir = f'results/FastQC/{GEO_name}/'
     shell:
         '''
-        mkdir -p "results/FastQC/{GEO_name}/"
-        fastqc -t {threads} -o {outdir} {input}
+        mkdir -p "{params.outdir}"
+        fastqc -t {threads} -o {params.outdir} {input}
         '''
 
 
