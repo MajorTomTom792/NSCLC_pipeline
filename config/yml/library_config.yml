@@ -9,6 +9,7 @@ dependencies:
 - fastqc
 - bowtie
 - pysam
+- multiqc
 - pip:
     - pydeseq2
     - cutadapt

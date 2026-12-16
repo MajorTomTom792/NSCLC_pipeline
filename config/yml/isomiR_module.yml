@@ -1,14 +1,14 @@
 Name: 'NSCLC_master_yml'
 
-samples_tsv: 'path/to/samples.tsv'
+study_config: "data/metadata/GEO_studies.tsv"
+sample_config: "data/metadata/samples_metadata.tsv"
 
-Ascession_geo_name: 'GSE111803'
-
+Ascession_geo_name: GSE114711
 
 reference:
-  hairpin: 'references/Archives/hairpin.fa'
-  hsa_fasta: 'references/Archives/mature.fa'
-  hsa_gff: 'references/GFF/hsa.gff3'
+  hairpin: 'data/references/Archives/hairpin.fa'
+  hsa_fasta: 'data/references/Archives/mature.fa'
+  hsa_gff: 'data/references/GFF/hsa.gff3'
 
 
 #might not need fastqc
@@ -18,22 +18,11 @@ fastqc_params:
 #might not need multiqc
 multiqc_params:
   - '--outdir'
-  - 'path/to/multiqc_output'
+  - 'data/results/MultiQC'
 
 #write file, possibly tsv/CSV, like the one in the google sheets
 cutadapt_params:
-  - '-a'
   - 'AGATCGGAAGAGCACACGTCTGAACTCCAGTCAC'
-  - '-A'
-  - 'AGATCGGAAGAGCGTCGTGTAGGGAAAGAGTGT'
-  - '-o'
-  - 'path/to/trimmed_output_R1.fastq.gz'
-  - '-p'
-  - 'path/to/trimmed_output_R2.fastq.gz'
-  - '--minimum-length'
-  - '18'
-  - '--maximum-length'
-  - '30'
 
 bowtie1_params:
   - '-S'

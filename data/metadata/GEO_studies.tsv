@@ -1,0 +1,4 @@
+Accession	Num_samples	Control/Benign	NSCLC	Exo_method	Library_prep	Rna_extract	Sequencer	UMI attached	5' Adaptor	3' Adaptor
+GSE114711	26	7	19	SEC	NEBNext sRNA kit	miRNeasy Mini	NextSeq 500	No		AGATCGGAAGAGCACACGTCT
+GSE111803	10	5	5	TEI kit	TruSeq Prep	PARIS Kit	Hiseq 250	No		TGGAATTCTCGGGTGCCAAGG
+GSE196159	8	4	4	dUC	NA	TRIzol LS 	NextSeq 500	No		
