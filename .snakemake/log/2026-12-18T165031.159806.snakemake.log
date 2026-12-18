@@ -1,0 +1,63 @@
+Assuming unrestricted shared filesystem usage.
+
+SNAKEMAKE
+=========
+  Date: 2026-12-18 16:50:31
+  Workflow ID: 17a8ea9f-b3eb-4f82-9389-e8a63e1bdb12
+  Platform: macOS-15.7.5-arm64-arm-64bit-Mach-O
+  Host: mbair142414
+  User: tyu28
+  Snakemake version: 9.27.0
+  Python version: 3.14.7 | packaged by conda-forge | (main, Sep  2 2026, 21:04:32) [Clang 20.1.8 ]
+  Command: /Users/tyu28/.pixi/envs/snakemake/bin/snakemake -c 1 -s workflow/smk/Master_NSCLC.smk
+  Snakefile: /Users/tyu28/PycharmProjects/NSCLC_project/workflow/smk/Master_NSCLC.smk
+  Base directory: /Users/tyu28/PycharmProjects/NSCLC_project/workflow/smk
+  Run directory: /Users/tyu28/PycharmProjects/NSCLC_project
+  Working directory: /Users/tyu28/PycharmProjects/NSCLC_project
+  Config file(s): ['config/yml/isomiR_module.yml']
+  Config MD5: 0b23a0999225946b6c3f8a5f16ffccf8
+
+Building DAG of jobs...
+Using shell: /bin/bash
+Provided cores: 1 (use --cores to define parallelism)
+Rules claiming more threads will be scaled down.
+Conda environments: ignored
+Job stats:
+job              count
+-------------  -------
+download_ena        26
+QC_analysis          1
+Regula_Ultima        1
+total               28
+
+Select jobs to execute...
+Execute 1 jobs...
+[Fri Dec 18 16:50:32 2026]
+localrule download_ena:
+    output: config/Accession_files/GSE114711/SRR7189563.fastq.gz
+    jobid: 8
+    reason: Missing output files: config/Accession_files/GSE114711/SRR7189563.fastq.gz
+    wildcards: GEO_name=GSE114711, accession=SRR7189563
+    resources: tmpdir=/var/folders/r6/9ykt388n435338l4zd_jqwhn0s7tb8/T
+RuleException:
+CalledProcessError in file "/Users/tyu28/PycharmProjects/NSCLC_project/workflow/smk/Master_NSCLC.smk", line 41:
+Command 'set -euo pipefail;  
+        url=$(curl -s "https://ebi.ac.ukSRR7189563&result=read_run&fields=fastq_ftp" | tail -n +2 | cut -f 2)
+        curl -fL "https://$url" -o config/Accession_files/GSE114711/SRR7189563.fastq.gz' returned non-zero exit status 3.
+[Fri Dec 18 16:50:32 2026]
+Error in rule download_ena:
+    message: None
+    jobid: 8
+    output: config/Accession_files/GSE114711/SRR7189563.fastq.gz
+    shell:
+        
+        url=$(curl -s "https://ebi.ac.ukSRR7189563&result=read_run&fields=fastq_ftp" | tail -n +2 | cut -f 2)
+        curl -fL "https://$url" -o config/Accession_files/GSE114711/SRR7189563.fastq.gz
+        
+        (command exited with non-zero exit code)
+Shutting down, this might take some time.
+Exiting because a job execution failed. Look above for error messages
+Complete log(s): /Users/tyu28/PycharmProjects/NSCLC_project/.snakemake/log/2026-12-18T165031.159806.snakemake.log
+Elapsed time: 0:00:01.043670
+WorkflowError:
+At least one job did not complete successfully.

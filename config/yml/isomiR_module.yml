@@ -22,7 +22,7 @@ multiqc_params:
 
 #write file, possibly tsv/CSV, like the one in the google sheets
 cutadapt_params:
-  - 'AGATCGGAAGAGCACACGTCTGAACTCCAGTCAC'
+  -a study_config['3_Adaptor']
 
 bowtie1_params:
   - '-S'
