@@ -45,6 +45,7 @@ rule download_ena:
         # actually downloads, using variable $url
         #curl -fL "https://$url" -o {output.fq}
    
+   
 """
 rule cutadapt:
     input:
