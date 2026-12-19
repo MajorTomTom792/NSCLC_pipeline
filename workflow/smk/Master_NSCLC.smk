@@ -29,29 +29,29 @@ rule Regula_Ultima:
     input:
         ### Depends on the output of the last snakerule
         expand(
-            "data/results/Cutadapt/{GEO_name}/{accession}_trimmed.fastq.gz",
+            "/Users/tyu28/Cutadapt/{GEO_name}/{accession}_trimmed.fastq.gz",
             GEO_name=GEO_name,
             accession=ACCESSIONS,
         )
-"""
+
 ### Downloads fastq.gz from ENA, faster than from NCBI
 rule download_ena:
     output: 
-        fq = "data/fastq_files/{GEO_name}/{accession}.fastq.gz"
+        fq = "/Users/tyu28/{GEO_name}/{accession}.fastq.gz"
+    
     shell:
       
         # Run shell command to fetch url
-        #url=$(curl -s "https://ebi.ac.uk{wildcards.accession}&result=read_run&fields=fastq_ftp" | tail -n +2 | cut -f 2)
+        url=$(curl -s "https://ebi.ac.uk{wildcards.accession}&result=read_run&fields=fastq_ftp" | tail -n +2 | cut -f 2)
         # actually downloads, using variable $url
-        #curl -fL "https://$url" -o {output.fq}
+        curl -fL "https://$url" -o {output.fq}
    
    
-"""
 rule cutadapt:
     input:
-        fq = "data/fastq_files/{GEO_name}/{accession}.fastq.gz"
+        fq = "/Users/tyu28/{GEO_name}/{accession}.fastq.gz"
     output:
-        fq = "data/results/Cutadapt/{GEO_name}/{accession}_trimmed.fastq.gz"
+        fq = "/Users/tyu28/Cutadapt/{GEO_name}/{accession}_trimmed.fastq.gz"
     params:
         outdir = outdir(wildcards, output),
         threads = 2
