@@ -13,3 +13,9 @@ __pycache__/
 
 # Ignore Jupyter Notebook checkpoint states (autosave fragments)
 .ipynb_checkpoints/
+
+# macOS
+.DS_Store
+
+# Snakemake temp/logs
+.snakemake/
