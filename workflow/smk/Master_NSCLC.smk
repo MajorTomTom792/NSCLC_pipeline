@@ -15,8 +15,6 @@ with open(accessions_file) as f:
     ACCESSIONS = [line.strip() for line in f if line.strip()]
 
 adaptor = str(study_config.loc[GEO_name, "3_Adaptor"]).strip()
-if not adaptor or adaptor.lower() in {"nan", "na"}:
-    raise ValueError(f"No 3_Adaptor value for {GEO_name}")
 
 wildcard_constraints:
     GEO_name=r"[^/]+",
