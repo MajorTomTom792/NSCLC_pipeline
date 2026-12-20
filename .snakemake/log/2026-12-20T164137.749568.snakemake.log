@@ -1,0 +1,379 @@
+Assuming unrestricted shared filesystem usage.
+
+SNAKEMAKE
+=========
+  Date: 2026-12-20 16:41:37
+  Workflow ID: e4eba9e3-ef33-40f0-bad5-6915e317c9d5
+  Platform: macOS-15.7.5-arm64-arm-64bit-Mach-O
+  Host: mbair142414
+  User: tyu28
+  Snakemake version: 9.27.0
+  Python version: 3.14.7 | packaged by conda-forge | (main, Sep  2 2026, 21:04:32) [Clang 20.1.8 ]
+  Command: /Users/tyu28/.pixi/envs/snakemake/bin/snakemake --cores 2 --snakefile workflow/smk/Master_NSCLC.smk
+  Snakefile: /Users/tyu28/PycharmProjects/NSCLC_project/workflow/smk/Master_NSCLC.smk
+  Base directory: /Users/tyu28/PycharmProjects/NSCLC_project/workflow/smk
+  Run directory: /Users/tyu28/PycharmProjects/NSCLC_project
+  Working directory: /Users/tyu28/PycharmProjects/NSCLC_project
+  Config file(s): ['config/yml/isomiR_module.yml']
+  Config MD5: 45bb9572a2fdbbe56bf06a2c2717db42
+
+Building DAG of jobs...
+Using shell: /bin/bash
+Provided cores: 2
+Rules claiming more threads will be scaled down.
+Job stats:
+job              count
+-------------  -------
+cutadapt            26
+Regula_Ultima        1
+total               27
+
+Select jobs to execute...
+Execute 2 jobs...
+[Sun Dec 20 16:41:38 2026]
+localrule cutadapt:
+    input: /Users/tyu28/FASTQ/GSE114711/SRR7189562_1.fastq.gz
+    output: /Users/tyu28/FASTQ/Trimmed/GSE114711/SRR7189562_trimmed.fastq.gz
+    jobid: 11
+    reason: Missing output files: /Users/tyu28/FASTQ/Trimmed/GSE114711/SRR7189562_trimmed.fastq.gz
+    wildcards: GEO_name=GSE114711, accession=SRR7189562
+    resources: tmpdir=/var/folders/r6/9ykt388n435338l4zd_jqwhn0s7tb8/T
+[Sun Dec 20 16:41:38 2026]
+localrule cutadapt:
+    input: /Users/tyu28/FASTQ/GSE114711/SRR7189573_1.fastq.gz
+    output: /Users/tyu28/FASTQ/Trimmed/GSE114711/SRR7189573_trimmed.fastq.gz
+    jobid: 33
+    reason: Missing output files: /Users/tyu28/FASTQ/Trimmed/GSE114711/SRR7189573_trimmed.fastq.gz
+    wildcards: GEO_name=GSE114711, accession=SRR7189573
+    resources: tmpdir=/var/folders/r6/9ykt388n435338l4zd_jqwhn0s7tb8/T
+Select jobs to execute...
+[Sun Dec 20 16:42:51 2026]
+Finished jobid: 33 (Rule: cutadapt)
+1 of 27 steps (4%) done
+Execute 1 jobs...
+[Sun Dec 20 16:42:52 2026]
+localrule cutadapt:
+    input: /Users/tyu28/FASTQ/GSE114711/SRR7189566_1.fastq.gz
+    output: /Users/tyu28/FASTQ/Trimmed/GSE114711/SRR7189566_trimmed.fastq.gz
+    jobid: 19
+    reason: Missing output files: /Users/tyu28/FASTQ/Trimmed/GSE114711/SRR7189566_trimmed.fastq.gz
+    wildcards: GEO_name=GSE114711, accession=SRR7189566
+    resources: tmpdir=/var/folders/r6/9ykt388n435338l4zd_jqwhn0s7tb8/T
+Select jobs to execute...
+[Sun Dec 20 16:43:31 2026]
+Finished jobid: 19 (Rule: cutadapt)
+2 of 27 steps (7%) done
+Execute 1 jobs...
+[Sun Dec 20 16:43:32 2026]
+localrule cutadapt:
+    input: /Users/tyu28/FASTQ/GSE114711/SRR7189577_1.fastq.gz
+    output: /Users/tyu28/FASTQ/Trimmed/GSE114711/SRR7189577_trimmed.fastq.gz
+    jobid: 41
+    reason: Missing output files: /Users/tyu28/FASTQ/Trimmed/GSE114711/SRR7189577_trimmed.fastq.gz
+    wildcards: GEO_name=GSE114711, accession=SRR7189577
+    resources: tmpdir=/var/folders/r6/9ykt388n435338l4zd_jqwhn0s7tb8/T
+Select jobs to execute...
+[Sun Dec 20 16:43:33 2026]
+Finished jobid: 11 (Rule: cutadapt)
+3 of 27 steps (11%) done
+Execute 1 jobs...
+[Sun Dec 20 16:43:33 2026]
+localrule cutadapt:
+    input: /Users/tyu28/FASTQ/GSE114711/SRR7189564_1.fastq.gz
+    output: /Users/tyu28/FASTQ/Trimmed/GSE114711/SRR7189564_trimmed.fastq.gz
+    jobid: 15
+    reason: Missing output files: /Users/tyu28/FASTQ/Trimmed/GSE114711/SRR7189564_trimmed.fastq.gz
+    wildcards: GEO_name=GSE114711, accession=SRR7189564
+    resources: tmpdir=/var/folders/r6/9ykt388n435338l4zd_jqwhn0s7tb8/T
+Select jobs to execute...
+[Sun Dec 20 16:44:09 2026]
+Finished jobid: 15 (Rule: cutadapt)
+4 of 27 steps (15%) done
+Execute 1 jobs...
+[Sun Dec 20 16:44:09 2026]
+localrule cutadapt:
+    input: /Users/tyu28/FASTQ/GSE114711/SRR7189569_1.fastq.gz
+    output: /Users/tyu28/FASTQ/Trimmed/GSE114711/SRR7189569_trimmed.fastq.gz
+    jobid: 25
+    reason: Missing output files: /Users/tyu28/FASTQ/Trimmed/GSE114711/SRR7189569_trimmed.fastq.gz
+    wildcards: GEO_name=GSE114711, accession=SRR7189569
+    resources: tmpdir=/var/folders/r6/9ykt388n435338l4zd_jqwhn0s7tb8/T
+Select jobs to execute...
+[Sun Dec 20 16:44:43 2026]
+Finished jobid: 41 (Rule: cutadapt)
+5 of 27 steps (19%) done
+Execute 1 jobs...
+[Sun Dec 20 16:44:44 2026]
+localrule cutadapt:
+    input: /Users/tyu28/FASTQ/GSE114711/SRR7189575_1.fastq.gz
+    output: /Users/tyu28/FASTQ/Trimmed/GSE114711/SRR7189575_trimmed.fastq.gz
+    jobid: 37
+    reason: Missing output files: /Users/tyu28/FASTQ/Trimmed/GSE114711/SRR7189575_trimmed.fastq.gz
+    wildcards: GEO_name=GSE114711, accession=SRR7189575
+    resources: tmpdir=/var/folders/r6/9ykt388n435338l4zd_jqwhn0s7tb8/T
+Select jobs to execute...
+[Sun Dec 20 16:45:35 2026]
+Finished jobid: 37 (Rule: cutadapt)
+6 of 27 steps (22%) done
+Execute 1 jobs...
+[Sun Dec 20 16:45:35 2026]
+localrule cutadapt:
+    input: /Users/tyu28/FASTQ/GSE114711/SRR7189567_1.fastq.gz
+    output: /Users/tyu28/FASTQ/Trimmed/GSE114711/SRR7189567_trimmed.fastq.gz
+    jobid: 21
+    reason: Missing output files: /Users/tyu28/FASTQ/Trimmed/GSE114711/SRR7189567_trimmed.fastq.gz
+    wildcards: GEO_name=GSE114711, accession=SRR7189567
+    resources: tmpdir=/var/folders/r6/9ykt388n435338l4zd_jqwhn0s7tb8/T
+Select jobs to execute...
+[Sun Dec 20 16:45:47 2026]
+Finished jobid: 25 (Rule: cutadapt)
+7 of 27 steps (26%) done
+Execute 1 jobs...
+[Sun Dec 20 16:45:47 2026]
+localrule cutadapt:
+    input: /Users/tyu28/FASTQ/GSE114711/SRR7189559_1.fastq.gz
+    output: /Users/tyu28/FASTQ/Trimmed/GSE114711/SRR7189559_trimmed.fastq.gz
+    jobid: 5
+    reason: Missing output files: /Users/tyu28/FASTQ/Trimmed/GSE114711/SRR7189559_trimmed.fastq.gz
+    wildcards: GEO_name=GSE114711, accession=SRR7189559
+    resources: tmpdir=/var/folders/r6/9ykt388n435338l4zd_jqwhn0s7tb8/T
+Select jobs to execute...
+[Sun Dec 20 16:46:28 2026]
+Finished jobid: 21 (Rule: cutadapt)
+8 of 27 steps (30%) done
+Execute 1 jobs...
+[Sun Dec 20 16:46:28 2026]
+localrule cutadapt:
+    input: /Users/tyu28/FASTQ/GSE114711/SRR7189560_1.fastq.gz
+    output: /Users/tyu28/FASTQ/Trimmed/GSE114711/SRR7189560_trimmed.fastq.gz
+    jobid: 7
+    reason: Missing output files: /Users/tyu28/FASTQ/Trimmed/GSE114711/SRR7189560_trimmed.fastq.gz
+    wildcards: GEO_name=GSE114711, accession=SRR7189560
+    resources: tmpdir=/var/folders/r6/9ykt388n435338l4zd_jqwhn0s7tb8/T
+Select jobs to execute...
+[Sun Dec 20 16:46:37 2026]
+Finished jobid: 5 (Rule: cutadapt)
+9 of 27 steps (33%) done
+Execute 1 jobs...
+[Sun Dec 20 16:46:37 2026]
+localrule cutadapt:
+    input: /Users/tyu28/FASTQ/GSE114711/SRR7189581_1.fastq.gz
+    output: /Users/tyu28/FASTQ/Trimmed/GSE114711/SRR7189581_trimmed.fastq.gz
+    jobid: 49
+    reason: Missing output files: /Users/tyu28/FASTQ/Trimmed/GSE114711/SRR7189581_trimmed.fastq.gz
+    wildcards: GEO_name=GSE114711, accession=SRR7189581
+    resources: tmpdir=/var/folders/r6/9ykt388n435338l4zd_jqwhn0s7tb8/T
+Select jobs to execute...
+[Sun Dec 20 16:47:11 2026]
+Finished jobid: 7 (Rule: cutadapt)
+10 of 27 steps (37%) done
+Execute 1 jobs...
+[Sun Dec 20 16:47:12 2026]
+localrule cutadapt:
+    input: /Users/tyu28/FASTQ/GSE114711/SRR7189570_1.fastq.gz
+    output: /Users/tyu28/FASTQ/Trimmed/GSE114711/SRR7189570_trimmed.fastq.gz
+    jobid: 27
+    reason: Missing output files: /Users/tyu28/FASTQ/Trimmed/GSE114711/SRR7189570_trimmed.fastq.gz
+    wildcards: GEO_name=GSE114711, accession=SRR7189570
+    resources: tmpdir=/var/folders/r6/9ykt388n435338l4zd_jqwhn0s7tb8/T
+Select jobs to execute...
+[Sun Dec 20 16:47:30 2026]
+Finished jobid: 49 (Rule: cutadapt)
+11 of 27 steps (41%) done
+Execute 1 jobs...
+[Sun Dec 20 16:47:30 2026]
+localrule cutadapt:
+    input: /Users/tyu28/FASTQ/GSE114711/SRR7189579_1.fastq.gz
+    output: /Users/tyu28/FASTQ/Trimmed/GSE114711/SRR7189579_trimmed.fastq.gz
+    jobid: 45
+    reason: Missing output files: /Users/tyu28/FASTQ/Trimmed/GSE114711/SRR7189579_trimmed.fastq.gz
+    wildcards: GEO_name=GSE114711, accession=SRR7189579
+    resources: tmpdir=/var/folders/r6/9ykt388n435338l4zd_jqwhn0s7tb8/T
+Select jobs to execute...
+[Sun Dec 20 16:48:00 2026]
+Finished jobid: 27 (Rule: cutadapt)
+12 of 27 steps (44%) done
+Execute 1 jobs...
+[Sun Dec 20 16:48:01 2026]
+localrule cutadapt:
+    input: /Users/tyu28/FASTQ/GSE114711/SRR7189582_1.fastq.gz
+    output: /Users/tyu28/FASTQ/Trimmed/GSE114711/SRR7189582_trimmed.fastq.gz
+    jobid: 51
+    reason: Missing output files: /Users/tyu28/FASTQ/Trimmed/GSE114711/SRR7189582_trimmed.fastq.gz
+    wildcards: GEO_name=GSE114711, accession=SRR7189582
+    resources: tmpdir=/var/folders/r6/9ykt388n435338l4zd_jqwhn0s7tb8/T
+Select jobs to execute...
+[Sun Dec 20 16:48:17 2026]
+Finished jobid: 45 (Rule: cutadapt)
+13 of 27 steps (48%) done
+Execute 1 jobs...
+[Sun Dec 20 16:48:17 2026]
+localrule cutadapt:
+    input: /Users/tyu28/FASTQ/GSE114711/SRR7189561_1.fastq.gz
+    output: /Users/tyu28/FASTQ/Trimmed/GSE114711/SRR7189561_trimmed.fastq.gz
+    jobid: 9
+    reason: Missing output files: /Users/tyu28/FASTQ/Trimmed/GSE114711/SRR7189561_trimmed.fastq.gz
+    wildcards: GEO_name=GSE114711, accession=SRR7189561
+    resources: tmpdir=/var/folders/r6/9ykt388n435338l4zd_jqwhn0s7tb8/T
+Select jobs to execute...
+[Sun Dec 20 16:48:52 2026]
+Finished jobid: 51 (Rule: cutadapt)
+14 of 27 steps (52%) done
+Execute 1 jobs...
+[Sun Dec 20 16:48:52 2026]
+localrule cutadapt:
+    input: /Users/tyu28/FASTQ/GSE114711/SRR7189568_1.fastq.gz
+    output: /Users/tyu28/FASTQ/Trimmed/GSE114711/SRR7189568_trimmed.fastq.gz
+    jobid: 23
+    reason: Missing output files: /Users/tyu28/FASTQ/Trimmed/GSE114711/SRR7189568_trimmed.fastq.gz
+    wildcards: GEO_name=GSE114711, accession=SRR7189568
+    resources: tmpdir=/var/folders/r6/9ykt388n435338l4zd_jqwhn0s7tb8/T
+Select jobs to execute...
+[Sun Dec 20 16:49:43 2026]
+Finished jobid: 9 (Rule: cutadapt)
+15 of 27 steps (56%) done
+Execute 1 jobs...
+[Sun Dec 20 16:49:44 2026]
+localrule cutadapt:
+    input: /Users/tyu28/FASTQ/GSE114711/SRR7189571_1.fastq.gz
+    output: /Users/tyu28/FASTQ/Trimmed/GSE114711/SRR7189571_trimmed.fastq.gz
+    jobid: 29
+    reason: Missing output files: /Users/tyu28/FASTQ/Trimmed/GSE114711/SRR7189571_trimmed.fastq.gz
+    wildcards: GEO_name=GSE114711, accession=SRR7189571
+    resources: tmpdir=/var/folders/r6/9ykt388n435338l4zd_jqwhn0s7tb8/T
+Select jobs to execute...
+[Sun Dec 20 16:49:50 2026]
+Finished jobid: 23 (Rule: cutadapt)
+16 of 27 steps (59%) done
+Execute 1 jobs...
+[Sun Dec 20 16:49:50 2026]
+localrule cutadapt:
+    input: /Users/tyu28/FASTQ/GSE114711/SRR7189580_1.fastq.gz
+    output: /Users/tyu28/FASTQ/Trimmed/GSE114711/SRR7189580_trimmed.fastq.gz
+    jobid: 47
+    reason: Missing output files: /Users/tyu28/FASTQ/Trimmed/GSE114711/SRR7189580_trimmed.fastq.gz
+    wildcards: GEO_name=GSE114711, accession=SRR7189580
+    resources: tmpdir=/var/folders/r6/9ykt388n435338l4zd_jqwhn0s7tb8/T
+Select jobs to execute...
+[Sun Dec 20 16:50:34 2026]
+Finished jobid: 47 (Rule: cutadapt)
+17 of 27 steps (63%) done
+Execute 1 jobs...
+[Sun Dec 20 16:50:35 2026]
+localrule cutadapt:
+    input: /Users/tyu28/FASTQ/GSE114711/SRR7189558_1.fastq.gz
+    output: /Users/tyu28/FASTQ/Trimmed/GSE114711/SRR7189558_trimmed.fastq.gz
+    jobid: 3
+    reason: Missing output files: /Users/tyu28/FASTQ/Trimmed/GSE114711/SRR7189558_trimmed.fastq.gz
+    wildcards: GEO_name=GSE114711, accession=SRR7189558
+    resources: tmpdir=/var/folders/r6/9ykt388n435338l4zd_jqwhn0s7tb8/T
+Select jobs to execute...
+[Sun Dec 20 16:50:41 2026]
+Finished jobid: 29 (Rule: cutadapt)
+18 of 27 steps (67%) done
+Execute 1 jobs...
+[Sun Dec 20 16:50:41 2026]
+localrule cutadapt:
+    input: /Users/tyu28/FASTQ/GSE114711/SRR7189578_1.fastq.gz
+    output: /Users/tyu28/FASTQ/Trimmed/GSE114711/SRR7189578_trimmed.fastq.gz
+    jobid: 43
+    reason: Missing output files: /Users/tyu28/FASTQ/Trimmed/GSE114711/SRR7189578_trimmed.fastq.gz
+    wildcards: GEO_name=GSE114711, accession=SRR7189578
+    resources: tmpdir=/var/folders/r6/9ykt388n435338l4zd_jqwhn0s7tb8/T
+Select jobs to execute...
+[Sun Dec 20 16:51:15 2026]
+Finished jobid: 43 (Rule: cutadapt)
+19 of 27 steps (70%) done
+Execute 1 jobs...
+[Sun Dec 20 16:51:15 2026]
+localrule cutadapt:
+    input: /Users/tyu28/FASTQ/GSE114711/SRR7189576_1.fastq.gz
+    output: /Users/tyu28/FASTQ/Trimmed/GSE114711/SRR7189576_trimmed.fastq.gz
+    jobid: 39
+    reason: Missing output files: /Users/tyu28/FASTQ/Trimmed/GSE114711/SRR7189576_trimmed.fastq.gz
+    wildcards: GEO_name=GSE114711, accession=SRR7189576
+    resources: tmpdir=/var/folders/r6/9ykt388n435338l4zd_jqwhn0s7tb8/T
+Select jobs to execute...
+[Sun Dec 20 16:51:36 2026]
+Finished jobid: 3 (Rule: cutadapt)
+20 of 27 steps (74%) done
+Execute 1 jobs...
+[Sun Dec 20 16:51:36 2026]
+localrule cutadapt:
+    input: /Users/tyu28/FASTQ/GSE114711/SRR7189565_1.fastq.gz
+    output: /Users/tyu28/FASTQ/Trimmed/GSE114711/SRR7189565_trimmed.fastq.gz
+    jobid: 17
+    reason: Missing output files: /Users/tyu28/FASTQ/Trimmed/GSE114711/SRR7189565_trimmed.fastq.gz
+    wildcards: GEO_name=GSE114711, accession=SRR7189565
+    resources: tmpdir=/var/folders/r6/9ykt388n435338l4zd_jqwhn0s7tb8/T
+Select jobs to execute...
+[Sun Dec 20 16:51:49 2026]
+Finished jobid: 39 (Rule: cutadapt)
+21 of 27 steps (78%) done
+Execute 1 jobs...
+[Sun Dec 20 16:51:49 2026]
+localrule cutadapt:
+    input: /Users/tyu28/FASTQ/GSE114711/SRR7189574_1.fastq.gz
+    output: /Users/tyu28/FASTQ/Trimmed/GSE114711/SRR7189574_trimmed.fastq.gz
+    jobid: 35
+    reason: Missing output files: /Users/tyu28/FASTQ/Trimmed/GSE114711/SRR7189574_trimmed.fastq.gz
+    wildcards: GEO_name=GSE114711, accession=SRR7189574
+    resources: tmpdir=/var/folders/r6/9ykt388n435338l4zd_jqwhn0s7tb8/T
+Select jobs to execute...
+[Sun Dec 20 16:52:21 2026]
+Finished jobid: 17 (Rule: cutadapt)
+22 of 27 steps (81%) done
+Execute 1 jobs...
+[Sun Dec 20 16:52:22 2026]
+localrule cutadapt:
+    input: /Users/tyu28/FASTQ/GSE114711/SRR7189563_1.fastq.gz
+    output: /Users/tyu28/FASTQ/Trimmed/GSE114711/SRR7189563_trimmed.fastq.gz
+    jobid: 13
+    reason: Missing output files: /Users/tyu28/FASTQ/Trimmed/GSE114711/SRR7189563_trimmed.fastq.gz
+    wildcards: GEO_name=GSE114711, accession=SRR7189563
+    resources: tmpdir=/var/folders/r6/9ykt388n435338l4zd_jqwhn0s7tb8/T
+Select jobs to execute...
+[Sun Dec 20 16:52:28 2026]
+Finished jobid: 35 (Rule: cutadapt)
+23 of 27 steps (85%) done
+Execute 1 jobs...
+[Sun Dec 20 16:52:28 2026]
+localrule cutadapt:
+    input: /Users/tyu28/FASTQ/GSE114711/SRR7189557_1.fastq.gz
+    output: /Users/tyu28/FASTQ/Trimmed/GSE114711/SRR7189557_trimmed.fastq.gz
+    jobid: 1
+    reason: Missing output files: /Users/tyu28/FASTQ/Trimmed/GSE114711/SRR7189557_trimmed.fastq.gz
+    wildcards: GEO_name=GSE114711, accession=SRR7189557
+    resources: tmpdir=/var/folders/r6/9ykt388n435338l4zd_jqwhn0s7tb8/T
+Select jobs to execute...
+[Sun Dec 20 16:53:08 2026]
+Finished jobid: 13 (Rule: cutadapt)
+24 of 27 steps (89%) done
+Execute 1 jobs...
+[Sun Dec 20 16:53:09 2026]
+localrule cutadapt:
+    input: /Users/tyu28/FASTQ/GSE114711/SRR7189572_1.fastq.gz
+    output: /Users/tyu28/FASTQ/Trimmed/GSE114711/SRR7189572_trimmed.fastq.gz
+    jobid: 31
+    reason: Missing output files: /Users/tyu28/FASTQ/Trimmed/GSE114711/SRR7189572_trimmed.fastq.gz
+    wildcards: GEO_name=GSE114711, accession=SRR7189572
+    resources: tmpdir=/var/folders/r6/9ykt388n435338l4zd_jqwhn0s7tb8/T
+[Sun Dec 20 16:53:10 2026]
+Finished jobid: 1 (Rule: cutadapt)
+25 of 27 steps (93%) done
+[Sun Dec 20 16:53:42 2026]
+Finished jobid: 31 (Rule: cutadapt)
+26 of 27 steps (96%) done
+Select jobs to execute...
+Execute 1 jobs...
+[Sun Dec 20 16:53:42 2026]
+localrule Regula_Ultima:
+    input: /Users/tyu28/FASTQ/Trimmed/GSE114711/SRR7189557_trimmed.fastq.gz, /Users/tyu28/FASTQ/Trimmed/GSE114711/SRR7189558_trimmed.fastq.gz, /Users/tyu28/FASTQ/Trimmed/GSE114711/SRR7189559_trimmed.fastq.gz, /Users/tyu28/FASTQ/Trimmed/GSE114711/SRR7189560_trimmed.fastq.gz, /Users/tyu28/FASTQ/Trimmed/GSE114711/SRR7189561_trimmed.fastq.gz, /Users/tyu28/FASTQ/Trimmed/GSE114711/SRR7189562_trimmed.fastq.gz, /Users/tyu28/FASTQ/Trimmed/GSE114711/SRR7189563_trimmed.fastq.gz, /Users/tyu28/FASTQ/Trimmed/GSE114711/SRR7189564_trimmed.fastq.gz, /Users/tyu28/FASTQ/Trimmed/GSE114711/SRR7189565_trimmed.fastq.gz, /Users/tyu28/FASTQ/Trimmed/GSE114711/SRR7189566_trimmed.fastq.gz, /Users/tyu28/FASTQ/Trimmed/GSE114711/SRR7189567_trimmed.fastq.gz, /Users/tyu28/FASTQ/Trimmed/GSE114711/SRR7189568_trimmed.fastq.gz, /Users/tyu28/FASTQ/Trimmed/GSE114711/SRR7189569_trimmed.fastq.gz, /Users/tyu28/FASTQ/Trimmed/GSE114711/SRR7189570_trimmed.fastq.gz, /Users/tyu28/FASTQ/Trimmed/GSE114711/SRR7189571_trimmed.fastq.gz, /Users/tyu28/FASTQ/Trimmed/GSE114711/SRR7189572_trimmed.fastq.gz, /Users/tyu28/FASTQ/Trimmed/GSE114711/SRR7189573_trimmed.fastq.gz, /Users/tyu28/FASTQ/Trimmed/GSE114711/SRR7189574_trimmed.fastq.gz, /Users/tyu28/FASTQ/Trimmed/GSE114711/SRR7189575_trimmed.fastq.gz, /Users/tyu28/FASTQ/Trimmed/GSE114711/SRR7189576_trimmed.fastq.gz, /Users/tyu28/FASTQ/Trimmed/GSE114711/SRR7189577_trimmed.fastq.gz, /Users/tyu28/FASTQ/Trimmed/GSE114711/SRR7189578_trimmed.fastq.gz, /Users/tyu28/FASTQ/Trimmed/GSE114711/SRR7189579_trimmed.fastq.gz, /Users/tyu28/FASTQ/Trimmed/GSE114711/SRR7189580_trimmed.fastq.gz, /Users/tyu28/FASTQ/Trimmed/GSE114711/SRR7189581_trimmed.fastq.gz, /Users/tyu28/FASTQ/Trimmed/GSE114711/SRR7189582_trimmed.fastq.gz
+    jobid: 0
+    reason: Input files updated by another job: /Users/tyu28/FASTQ/Trimmed/GSE114711/SRR7189563_trimmed.fastq.gz, /Users/tyu28/FASTQ/Trimmed/GSE114711/SRR7189566_trimmed.fastq.gz, /Users/tyu28/FASTQ/Trimmed/GSE114711/SRR7189582_trimmed.fastq.gz, /Users/tyu28/FASTQ/Trimmed/GSE114711/SRR7189576_trimmed.fastq.gz, /Users/tyu28/FASTQ/Trimmed/GSE114711/SRR7189567_trimmed.fastq.gz, /Users/tyu28/FASTQ/Trimmed/GSE114711/SRR7189574_trimmed.fastq.gz, /Users/tyu28/FASTQ/Trimmed/GSE114711/SRR7189575_trimmed.fastq.gz, /Users/tyu28/FASTQ/Trimmed/GSE114711/SRR7189580_trimmed.fastq.gz, /Users/tyu28/FASTQ/Trimmed/GSE114711/SRR7189581_trimmed.fastq.gz, /Users/tyu28/FASTQ/Trimmed/GSE114711/SRR7189568_trimmed.fastq.gz, /Users/tyu28/FASTQ/Trimmed/GSE114711/SRR7189571_trimmed.fastq.gz, /Users/tyu28/FASTQ/Trimmed/GSE114711/SRR7189572_trimmed.fastq.gz, /Users/tyu28/FASTQ/Trimmed/GSE114711/SRR7189564_trimmed.fastq.gz, /Users/tyu28/FASTQ/Trimmed/GSE114711/SRR7189573_trimmed.fastq.gz, /Users/tyu28/FASTQ/Trimmed/GSE114711/SRR7189558_trimmed.fastq.gz, /Users/tyu28/FASTQ/Trimmed/GSE114711/SRR7189577_trimmed.fastq.gz, /Users/tyu28/FASTQ/Trimmed/GSE114711/SRR7189561_trimmed.fastq.gz, /Users/tyu28/FASTQ/Trimmed/GSE114711/SRR7189569_trimmed.fastq.gz, /Users/tyu28/FASTQ/Trimmed/GSE114711/SRR7189557_trimmed.fastq.gz, /Users/tyu28/FASTQ/Trimmed/GSE114711/SRR7189560_trimmed.fastq.gz, /Users/tyu28/FASTQ/Trimmed/GSE114711/SRR7189559_trimmed.fastq.gz, /Users/tyu28/FASTQ/Trimmed/GSE114711/SRR7189562_trimmed.fastq.gz, /Users/tyu28/FASTQ/Trimmed/GSE114711/SRR7189578_trimmed.fastq.gz, /Users/tyu28/FASTQ/Trimmed/GSE114711/SRR7189570_trimmed.fastq.gz, /Users/tyu28/FASTQ/Trimmed/GSE114711/SRR7189579_trimmed.fastq.gz, /Users/tyu28/FASTQ/Trimmed/GSE114711/SRR7189565_trimmed.fastq.gz
+    resources: tmpdir=/var/folders/r6/9ykt388n435338l4zd_jqwhn0s7tb8/T
+[Sun Dec 20 16:53:42 2026]
+Finished jobid: 0 (Rule: Regula_Ultima)
+27 of 27 steps (100%) done
+Complete log(s): /Users/tyu28/PycharmProjects/NSCLC_project/.snakemake/log/2026-12-20T164137.749568.snakemake.log
+Elapsed time: 0:12:05.006274
