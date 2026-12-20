@@ -22,8 +22,9 @@ multiqc_params:
 
 #write file, possibly tsv/CSV, like the one in the google sheets
 cutadapt_params:
-  -a study_config['3_Adaptor']
-
+  threads: 2
+  min_Length: 15
+  max_Length: 30
 bowtie1_params:
   - '-S'
   - 'path/to/bowtie1_output.sam'

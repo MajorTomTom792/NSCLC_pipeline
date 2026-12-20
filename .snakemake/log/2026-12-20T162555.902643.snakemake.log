@@ -1,0 +1,93 @@
+Assuming unrestricted shared filesystem usage.
+
+SNAKEMAKE
+=========
+  Date: 2026-12-20 16:25:55
+  Workflow ID: 32618734-04df-4474-8a8b-356c8765b5d9
+  Platform: macOS-15.7.5-arm64-arm-64bit-Mach-O
+  Host: mbair142414
+  User: tyu28
+  Snakemake version: 9.27.0
+  Python version: 3.14.7 | packaged by conda-forge | (main, Sep  2 2026, 21:04:32) [Clang 20.1.8 ]
+  Command: /Users/tyu28/.pixi/envs/snakemake/bin/snakemake --cores 2 --snakefile workflow/smk/Master_NSCLC.smk
+  Snakefile: /Users/tyu28/PycharmProjects/NSCLC_project/workflow/smk/Master_NSCLC.smk
+  Base directory: /Users/tyu28/PycharmProjects/NSCLC_project/workflow/smk
+  Run directory: /Users/tyu28/PycharmProjects/NSCLC_project
+  Working directory: /Users/tyu28/PycharmProjects/NSCLC_project
+  Config file(s): ['config/yml/isomiR_module.yml']
+  Config MD5: 45bb9572a2fdbbe56bf06a2c2717db42
+
+Building DAG of jobs...
+Using shell: /bin/bash
+Provided cores: 2
+Rules claiming more threads will be scaled down.
+Job stats:
+job              count
+-------------  -------
+download_ena        26
+cutadapt            26
+Regula_Ultima        1
+total               53
+
+Select jobs to execute...
+Execute 2 jobs...
+[Sun Dec 20 16:25:56 2026]
+localrule download_ena:
+    output: /Users/tyu28/FASTQ/GSE114711/SRR7189560.fastq.gz
+    jobid: 8
+    reason: Missing output files: /Users/tyu28/FASTQ/GSE114711/SRR7189560.fastq.gz
+    wildcards: GEO_name=GSE114711, accession=SRR7189560
+    resources: tmpdir=/var/folders/r6/9ykt388n435338l4zd_jqwhn0s7tb8/T
+[Sun Dec 20 16:25:56 2026]
+localrule download_ena:
+    output: /Users/tyu28/FASTQ/GSE114711/SRR7189569.fastq.gz
+    jobid: 26
+    reason: Missing output files: /Users/tyu28/FASTQ/GSE114711/SRR7189569.fastq.gz
+    wildcards: GEO_name=GSE114711, accession=SRR7189569
+    resources: tmpdir=/var/folders/r6/9ykt388n435338l4zd_jqwhn0s7tb8/T
+RuleException:
+CalledProcessError in file "/Users/tyu28/PycharmProjects/NSCLC_project/workflow/smk/Master_NSCLC.smk", line 40:
+Command 'set -euo pipefail;  
+        # Run shell command to fetch url
+        url=$(curl -s "https://ebi.ac.ukSRR7189560&result=read_run&fields=fastq_ftp" | tail -n +2 | cut -f 2)
+        # actually downloads, using variable $url
+        curl -fL "https://$url" -o /Users/tyu28/FASTQ/GSE114711/SRR7189560.fastq.gz' returned non-zero exit status 3.
+[Sun Dec 20 16:25:56 2026]
+Error in rule download_ena:
+    message: None
+    jobid: 8
+    output: /Users/tyu28/FASTQ/GSE114711/SRR7189560.fastq.gz
+    shell:
+        
+        # Run shell command to fetch url
+        url=$(curl -s "https://ebi.ac.ukSRR7189560&result=read_run&fields=fastq_ftp" | tail -n +2 | cut -f 2)
+        # actually downloads, using variable $url
+        curl -fL "https://$url" -o /Users/tyu28/FASTQ/GSE114711/SRR7189560.fastq.gz
+        
+        (command exited with non-zero exit code)
+RuleException:
+CalledProcessError in file "/Users/tyu28/PycharmProjects/NSCLC_project/workflow/smk/Master_NSCLC.smk", line 40:
+Command 'set -euo pipefail;  
+        # Run shell command to fetch url
+        url=$(curl -s "https://ebi.ac.ukSRR7189569&result=read_run&fields=fastq_ftp" | tail -n +2 | cut -f 2)
+        # actually downloads, using variable $url
+        curl -fL "https://$url" -o /Users/tyu28/FASTQ/GSE114711/SRR7189569.fastq.gz' returned non-zero exit status 3.
+[Sun Dec 20 16:25:56 2026]
+Error in rule download_ena:
+    message: None
+    jobid: 26
+    output: /Users/tyu28/FASTQ/GSE114711/SRR7189569.fastq.gz
+    shell:
+        
+        # Run shell command to fetch url
+        url=$(curl -s "https://ebi.ac.ukSRR7189569&result=read_run&fields=fastq_ftp" | tail -n +2 | cut -f 2)
+        # actually downloads, using variable $url
+        curl -fL "https://$url" -o /Users/tyu28/FASTQ/GSE114711/SRR7189569.fastq.gz
+        
+        (command exited with non-zero exit code)
+Shutting down, this might take some time.
+Exiting because a job execution failed. Look above for error messages
+Complete log(s): /Users/tyu28/PycharmProjects/NSCLC_project/.snakemake/log/2026-12-20T162555.902643.snakemake.log
+Elapsed time: 0:00:00.961194
+WorkflowError:
+At least one job did not complete successfully.

@@ -1,0 +1,26 @@
+Assuming unrestricted shared filesystem usage.
+
+SNAKEMAKE
+=========
+  Date: 2026-12-20 16:40:33
+  Workflow ID: 6d146171-00a5-4b86-9a4e-3f62e5230a94
+  Platform: macOS-15.7.5-arm64-arm-64bit-Mach-O
+  Host: mbair142414
+  User: tyu28
+  Snakemake version: 9.27.0
+  Python version: 3.14.7 | packaged by conda-forge | (main, Sep  2 2026, 21:04:32) [Clang 20.1.8 ]
+  Command: /Users/tyu28/.pixi/envs/snakemake/bin/snakemake --cores 2 --snakefile workflow/smk/Master_NSCLC.smk
+  Snakefile: /Users/tyu28/PycharmProjects/NSCLC_project/workflow/smk/Master_NSCLC.smk
+  Base directory: /Users/tyu28/PycharmProjects/NSCLC_project/workflow/smk
+  Run directory: /Users/tyu28/PycharmProjects/NSCLC_project
+  Working directory: /Users/tyu28/PycharmProjects/NSCLC_project
+  Config file(s): ['config/yml/isomiR_module.yml']
+  Config MD5: 45bb9572a2fdbbe56bf06a2c2717db42
+
+Building DAG of jobs...
+MissingInputException in rule cutadapt in file "/Users/tyu28/PycharmProjects/NSCLC_project/workflow/smk/Master_NSCLC.smk", line 48:
+Missing input files for rule cutadapt:
+    output: /Users/tyu28/FASTQ/Trimmed/GSE114711/SRR7189557_trimmed.fastq.gz
+    wildcards: GEO_name=GSE114711, accession=SRR7189557
+    affected files:
+        /Users/tyu28/FASTQ/GSE114711/SRR7189557.fastq.gz
